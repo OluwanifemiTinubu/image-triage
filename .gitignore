@@ -1,0 +1,7 @@
+# Local editor/tooling runtime files
+.github/modernize/
+
+# Tool output and caches
+_trash/
+__pycache__/
+*.pyc
